@@ -1,6 +1,6 @@
 # Department of Computer Science
 # The College at Brockport
-## CSC 429: Object-Oriented Software Development
+### CSC 429: Object-Oriented Software Development
 ### Quick Reference on "Impresario" – the Observer Pattern Framework
 
 1. Consider a screen with the following fields:
